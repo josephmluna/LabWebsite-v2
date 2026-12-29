@@ -10,6 +10,6 @@ Our goal is to understand the RNA-level logic of how cells respond to infection.
 
 The lab is based in the **[Department of Biochemistry](https://case.edu/medicine/biochemistry/)** and **[Center for RNA Science and Therapeutics](https://case.edu/medicine/rnacenter/)** at Case Western Reserve University. To learn more about the goals of the lab, please check out the **[research]({{ "/research/" | relative_url }})** and **[publications]({{ "/publications/" | relative_url }})** pages.
 
-The lab accepts graduate students through the **[BSTP](https://case.edu/medicine/bstp/)** and **[MSTP](https://case.edu/medicine/mstp/)** graduate programs. Prospective graduate students, rotation students, and postdoctoral fellows are encouraged to **[get in touch]({{ "/contact/" | relative_url }})** with Joe.
+The lab accepts graduate students through the **[BSTP](https://case.edu/medicine/bstp/)** and **[MSTP](https://case.edu/medicine/mstp/)** graduate programs. Prospective graduate students, rotation students, and postdoctoral fellows are encouraged to **[get in touch]({{ "/join/" | relative_url }})** with Joe.
 
 <p style="text-align:center; margin-bottom:0"><img src="{{ '/images/CWRU_Logo.png' | relative_url }}" alt="Case Western Reserve University" style="max-width:180px; display:inline-block"></p>

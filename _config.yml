@@ -30,7 +30,7 @@ author:
   location         : "Cleveland, OH"
   employer         : "Case Western Reserve University"
   uri              : # URL
-  email            : "jml371@case.edu" 
+  # email removed from the sidebar on purpose (spam scrapers); the obfuscated address is on the Join page
 
   # Academic websites
   academia         : # URL
