@@ -39,15 +39,15 @@ author_profile: true
 01.2025
 : Our two newest PhD students, Alexa Schnell and Rohan Krishna officially join the lab. Welcome!
 
-12.2024
-: The lab is awarded an R35 grant from NIGMS giving us long-term support to chase down where RNA and protein meet inside the cell.
-
 11.2024
 : Kylee joins the lab for a rotation. Welcome Kylee!
 : The lab presents four posters at the Rustbelt RNA Meeting.
 
 08.2024
 : Edie presents a poster at the Intersections Undergrad Research symposium.
+
+07.2024
+: The lab is awarded an **R35 MIRA grant from NIGMS** giving us long-term support to chase down where RNA and protein meet inside the cell.
 
 06.2024
 : Soon (PhD), Brittany (PhD), Nadia (MS) and Saad (BS) all graduate. Congratulations to our 2024 grads!
