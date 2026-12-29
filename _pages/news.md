@@ -5,7 +5,7 @@ author_profile: true
 ---
 
 11.2026
-: Two new papers are out from the lab this month! The first, CLIPittyClip, introduces a single command framework for CLIP data analysis and is now out in NAR Genomics and Bioinformatics. The second, now out in Genome Biology, presents quantitative metrics for RNA binding proteins that Soon Yi initially started in the Jankowsky lab. We are so excited that these two stories are finally out!
+: Two new papers are out from the lab this month! The first, CLIPittyClip, introduces a single command framework for CLIP data analysis and is now out in **[NAR Genomics and Bioinformatics](https://doi.org/10.1093/nargab/lqag138)**. The second, now out in **[Genome Biology](https://doi.org/10.1186/s13059-026-04352-z)**, presents quantitative metrics for RNA binding proteins that Soon Yi initially started in the Jankowsky lab. We are so excited that these two stories are finally out!
 
 10.2025
 : The 31st Annual Rustbelt RNA meeting kicks off, co-organized by Joe with Ashleigh Schaffer. Over 330 RNA scientists convened in nearby Huron, Ohio for a trainee focused RNA meeting.
@@ -28,7 +28,7 @@ author_profile: true
 : Edie, Aryahi and Jillian present their senior capstone projects. Way to go!
 
 04.2025
-: Soon Yi's paper on inherent specificity and variation sensitivity as quantitative metrics for RNA binding proteins is up on bioRxiv. Congratulations Soon Yi!
+: Soon Yi's paper on inherent specificity and variation sensitivity as quantitative metrics for RNA binding proteins is up on **[bioRxiv](https://doi.org/10.1101/2025.03.28.646018)**. Congratulations Soon Yi!
 : Shashi presents our circular RNA work to the department. Way to go Shashi!
 : Joe gives an invited seminar at The Ohio State University. Special thanks to Vlad Belyy and this lab for the invitation!
 : Joe gives an invited seminar at Cleveland State University. Special thanks to Bibo Li for the invitation!
@@ -56,7 +56,7 @@ author_profile: true
 : Nadia defends her Master's thesis. Congratulations Nadia!!
 
 04.2024
-: Our colocalization CLIP story is published in RNA! Our first lab publication is now out. Here we describe a new way to achieve subcellular resolution for protein-RNA interactions.
+: Our colocalization CLIP story is published in **[RNA](https://doi.org/10.1261/rna.079890.123)**! Our first lab publication is now out. Here we describe a new way to achieve subcellular resolution for protein-RNA interactions.
 : Soon defends his PhD thesis, and his paper is accepted on the same day. Congratulations Soon!
 : Soon presents a poster at a Cold Spring Harbor Laboratory meeting.
 
@@ -67,7 +67,7 @@ author_profile: true
 : Brittany defends her PhD thesis. Congratulations Brittany!!
 
 10.2023
-: The lab's first preprint is now up on bioRxiv! We introduce a new method to map protein-RNA interactions with subcellular resolution. Congrats to the first author Soon Yi and Dr. Shashi Singh for making this happen!
+: The lab's first preprint is now up on **[bioRxiv](https://doi.org/10.1101/2023.10.26.563984)**! We introduce a new method to map protein-RNA interactions with subcellular resolution. Congrats to the first author Soon Yi and Dr. Shashi Singh for making this happen!
 
 09.2023
 : Aryahi joins the lab as an undergraduate researcher. Welcome Aryahi!
