@@ -60,6 +60,8 @@
 
 /* alumni table */
 .alumni-table {
+  display: block;
+  overflow-x: auto;
   width: 100%;
   font-size: 0.9em;
 
