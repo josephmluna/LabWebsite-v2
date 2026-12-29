@@ -7,9 +7,36 @@ author_profile: true
 11.2026
 : Two new papers are out from the lab this month! The first, CLIPittyClip, introduces a single command framework for CLIP data analysis and is now out in **[NAR Genomics and Bioinformatics](https://doi.org/10.1093/nargab/lqag138)**. The second, now out in **[Genome Biology](https://doi.org/10.1186/s13059-026-04352-z)**, presents quantitative metrics for RNA binding proteins that Soon Yi initially started in the Jankowsky lab. We are so excited that these two stories are finally out!
 
+10.2026
+: The entire lab heads to the Rustbelt RNA Meeting, now in Pittsburgh, where Rohan, Alexa and Vidusha all present posters!
+: Ryan Agate joins as an undergraduate researcher. Welcome Ryan!
+
+09.2026
+: Joe heads to the HCV-Flavi 2026 meeting in Copenhagen to present our newest work on noncanonical RNA binding proteins. He also attends the CoHEP symposium celebrating the 20th anniversary of the Copenhagen Hepatitis C Program at the University of Copenhagen.
+
+08.2026
+: Daniella Obidi arrives to rotate. Welcome Daniella!
+: The lab heads to a Guardians game.
+
+07.2026
+: Dr. Shashi Singh departs the lab to join Jacob Witten's lab in the Department of Genetics and Genome Sciences at CWRU. The lab floats the river to say farewell and wish him well on his new adventure!
+: The lab attends the Biochemistry Dept Annual Retreat with four posters.
+
+05.2026
+: The lab gathers for its fifth annual BBQ, which doubles as a farewell party for Dr. Soon Yi, who starts as a psychiatry resident at U. Penn Medicine. Congratulations Soon!
+: Joe and Soon Yi head to the annual RNA Society meeting in Montreal, where Soon presents the specificity story.
+
+03.2026
+: Rohan passes his qualifying exam. Congratulations, PhD candidate!
+: The lab holds its annual cleanup day, followed by revolving sushi!
+
+02.2026
+: Akshita Nigam joins as an undergraduate researcher. Welcome Akshita!
+: Alexa passes her qualifying exam. Congratulations, PhD candidate!
+: Joe presents at the RNA Center works in progress. Special thanks to Jonathan Gott for organizing!
+
 10.2025
 : The 31st Annual Rustbelt RNA meeting kicks off, co-organized by Joe with Ashleigh Schaffer. Over 330 RNA scientists convened in nearby Huron, Ohio for a trainee focused RNA meeting.
-: Rohan and Alexa both pass their qualifying exams. Congratulations, PhD candidates!
 
 09.2025
 : Penelope Cloonan joins the lab. Welcome Penelope!
@@ -24,7 +51,7 @@ author_profile: true
 : The lab welcomes Georgia and Rodney as student and teacher participants in the Cancer Center's Youth Engaged in Science (YES) program. Welcome Georgia and Rodney!
 
 05.2025
-: Edie, Aryahi and Jillian present their senior capstone projects, and the lab gathers for its third annual BBQ. Way to go!
+: Edie, Aryahi and Jillian present their senior capstone projects, and the lab gathers for its fourth annual BBQ. Way to go!
 
 04.2025
 : Soon Yi's paper on inherent specificity and variation sensitivity as quantitative metrics for RNA binding proteins is up on **[bioRxiv](https://doi.org/10.1101/2025.03.28.646018)**. Congratulations Soon Yi!
@@ -51,6 +78,7 @@ author_profile: true
 : Soon (PhD), Brittany (PhD), Nadia (MS) and Saad (BS) all graduate. Congratulations to our 2024 grads!
 
 05.2024
+: The lab gathers for its third annual BBQ.
 : Nadia defends her Master's thesis. Congratulations Nadia!
 
 04.2024
@@ -79,7 +107,7 @@ author_profile: true
 : Soon Yi joins the lab as a PhD student, transitioning from the Jankowsky Lab for his final year. Welcome Soon!
 
 05.2023
-: Seonghwan graduates with his Master's degree, and we send him off at our first Lab BBQ in Lakewood Park. Congratulations Seonghwan!
+: Seonghwan graduates with his Master's degree, and we send him off at our second annual Lab BBQ in Lakewood Park. Congratulations Seonghwan!
 : Saad is awarded an undergraduate SOURCE summer fellowship. Go Saad!
 
 04.2023
@@ -120,6 +148,7 @@ author_profile: true
 : Shashi Shekhar Singh joins the lab as postdoc. Welcome Shashi!
 
 05.2022
+: The lab holds its first BBQ.
 : The lab is awarded its first grant, an Innovation Pilot Grant from the Case Comprehensive Cancer Center.
 
 02.2022
