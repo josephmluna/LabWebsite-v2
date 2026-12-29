@@ -4,18 +4,20 @@ title: "Research"
 author_profile: true
 ---
 
-RNA binding proteins (RBPs) are central regulators of gene expression. They control how RNA is processed, localized, translated, and degraded, and their dysregulation underlies a broad range of human diseases, from viral infections to cancer and neurodegeneration. Despite their importance, we understand surprisingly little about how RBPs work together as a system, where in the cell their interactions occur, and how these parameters change during stress and infection.
+The Luna Lab investigates how RNA-binding proteins (RBPs) find and act on their RNA targets inside the cell, and how this process is shaped by subcellular location and changes in cell state. We use positive-sense RNA viruses as model systems, since these viruses depend on hijacking host RBPs to replicate and evade immune detection, giving us a natural window into how these interactions work. Using subcellular RNA profiling and proximity labeling, we map where in the cell RBP:RNA interactions occur and how that location shapes their function. Our goal is to uncover the regulatory logic governing these interactions, providing insight into fundamental RNA biology as well as potential therapeutic targets for viral infection and RBP-related disorders.
 
-Viruses are extraordinary tools for studying this biology. RNA viruses must commandeer the host cell's RNA regulatory machinery to replicate their genomes, produce viral proteins, and assemble new virions, all while evading innate immune defenses. The competition between virus and host plays out at the level of RNA, making viral infection a powerful lens through which to study the fundamental logic of RNA regulation.
+In addition, we are committed to training and mentoring the next generation of scientists in biomedical research. We further prioritize scientific outreach efforts at all levels to educate, inform and inspire.
 
-A central focus of the lab is the spatial dimension of RBP biology. We have developed approaches that preserve subcellular information during biochemical capture, allowing us to ask not just which RBPs bind which RNAs, but where in the cell these interactions occur. This spatial layer turns out to be critical: the same RBP can have opposing functions depending on its cellular location, and viruses actively manipulate subcellular RNA organization to their advantage.
+## What we're working on
 
-Some of the questions we pursue:
+{% capture text %}
+**Location and Specificity in RBP:RNA Interactions**
+RNA-binding proteins don't act the same way everywhere in the cell. We've developed new tools that combine sequencing with proximity labeling to capture RBP:RNA interactions with subcellular resolution, revealing how a protein's targets and behavior can shift depending on where it's located. This work has also exposed a more basic gap in the field, since unlike binding affinity, RNA-binding specificity has no standard way to be measured. We're building new quantitative metrics and computational tools to define and compare specificity across RBPs, to ask how specificity itself changes with subcellular location and cellular state.
+{% endcapture %}
+{% include feature.html image="/images/research/CoCLIP.png" alt="Subcellular tools for RBP:RNA interactions" text=text %}
 
-- **How do RBPs regulate the balance between viral genome replication, translation, and assembly?** RNA viruses face a fundamental paradox: the same genome must serve as template for replication, as mRNA for translation, and as packaged cargo for new virions. We use reverse genetics and advanced RNA profiling to map how host RBPs orchestrate these competing demands throughout the infection cycle.
-
-- **Where do RBP:RNA interactions take place, and why does location matter?** Using biochemical tools we developed, we capture RBP:RNA interactions with subcellular resolution, distinguishing interactions in the cytoplasm, at membranes, in replication compartments, and at sites of innate immune signaling. This spatial map reveals regulatory logic invisible to conventional approaches.
-
-- **How do RBP networks reorganize during infection to mount an antiviral response?** Host recognition of viral RNA is among the earliest steps in innate immune sensing. We combine experimental data with computational modeling to understand how RBP interaction networks shift during infection, identify key regulatory nodes, and reveal vulnerabilities at the host pathogen interface.
-
-To address these questions, we use a combination of proximity ligation and biochemical fractionation, viral reverse genetics, CRISPR based functional screening, quantitative RNA profiling, and computational network analysis.
+{% capture text %}
+**Noncanonical RBPs during Viral Infection:**
+Many proteins bind RNA only under specific conditions, and infection is one of the strongest triggers we know of. Using RNA viruses such as Zika virus and hepatitis C virus as model systems, we're systematically identifying proteins that gain RNA-binding activity specifically during infection, including many with no previously known role in RNA biology. Our goal is to understand what these noncanonical RNA-binding proteins are doing, why infection recruits them, and what this reveals about how cells reorganize their RNA regulation under stress.
+{% endcapture %}
+{% include feature.html image="/images/research/Lifecycle.png" alt="Decoding RBP dynamics during infection" text=text %}

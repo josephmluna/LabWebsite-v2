@@ -160,3 +160,30 @@
 .masthead__menu-item--lg a {
   font-size: 1.2em;
 }
+
+/* research page: image beside text */
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 1.5em;
+  margin: 1.5em 0;
+
+  img {
+    flex: 0 0 45%;
+    width: 45%;
+    height: auto;
+  }
+
+  p {
+    margin: 0 0 0.6em;
+  }
+
+  @media (max-width: 600px) {
+    flex-direction: column;
+
+    img {
+      width: 100%;
+      flex-basis: auto;
+    }
+  }
+}
