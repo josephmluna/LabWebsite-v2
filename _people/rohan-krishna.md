@@ -1,6 +1,6 @@
 ---
 title: "Rohan Krishna"
-role: "PhD Student"
+role: "PhD Student, Systems Biology and Bioinformatics"
 photo: "/images/people/rohan.jpg"
 ---
 
