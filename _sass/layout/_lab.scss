@@ -117,7 +117,7 @@
 
 /* sidebar: just the logo and the links */
 .author__avatar img {
-  width: 120px;
+  width: 160px;
   max-width: 100%;
   height: auto;
   padding: 0;
@@ -139,4 +139,24 @@
 .person-card__blank {
   aspect-ratio: 2 / 3;
   background: #eee;
+}
+
+/* centered footer with credit */
+.page__footer-copyright {
+  text-align: center;
+  color: #666;
+
+  p {
+    margin: 0.2em 0;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: underline;
+  }
+}
+
+/* site title in the masthead, bold and a touch larger than the tabs */
+.masthead__menu-item--lg a {
+  font-size: 1.2em;
 }

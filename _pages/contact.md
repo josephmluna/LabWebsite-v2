@@ -9,7 +9,7 @@ We are located in the Department of Biochemistry and Center for RNA Science and 
 [jml371@case.edu](mailto:jml371@case.edu)  
 Dept. of Biochemistry & Center for RNA Science and Therapeutics, Case Western Reserve University School of Medicine, Cleveland, OH
 
-<img src="/images/CWRU_sign.jpg" alt="CWRU">
+<img src="{{ '/images/CWRU_sign.jpg' | relative_url }}" alt="CWRU">
 
 ## Graduate Students
 
