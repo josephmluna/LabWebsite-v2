@@ -187,3 +187,87 @@
     }
   }
 }
+
+/* consistent text, headings and lists (charter and everywhere else) */
+.page__content {
+  p,
+  ul,
+  ol,
+  li {
+    font-size: 1em;
+    line-height: 1.5;
+  }
+
+  /* heading ladder: section > group > label */
+  h2 {
+    font-size: 1.4em;
+    margin: 2em 0 0.5em;
+  }
+
+  h3 {
+    font-size: 1.15em;
+    font-weight: 700;
+    color: var(--global-link-color);
+    margin: 2em 0 0.4em;
+  }
+
+  h4 {
+    font-size: 1em;
+    font-weight: 700;
+    color: var(--global-text-color);
+    margin: 1.3em 0 0.3em;
+  }
+
+  /* tighter, even bullets */
+  ul,
+  ol {
+    margin: 0.4em 0 1em;
+    padding-left: 1.3em;
+  }
+
+  li {
+    margin-bottom: 0.3em;
+
+    p {
+      margin: 0 0 0.3em;
+    }
+
+    ul,
+    ol {
+      margin: 0.3em 0 0.3em;
+    }
+  }
+
+  /* table of contents in two columns */
+  #table-of-contents + ul {
+    columns: 2;
+    column-gap: 2em;
+
+    li {
+      break-inside: avoid;
+    }
+
+    @media (max-width: 600px) {
+      columns: 1;
+    }
+  }
+
+  /* quotes */
+  blockquote {
+    margin: 1.2em 0;
+    padding: 0 0 0 1em;
+    border-left: 3px solid var(--global-link-color);
+    font-style: italic;
+
+    p {
+      margin: 0;
+    }
+  }
+}
+
+/* keep jump-link targets clear of the fixed top bar */
+.page__content h2,
+.page__content h3,
+.page__content h4 {
+  scroll-margin-top: 4em;
+}

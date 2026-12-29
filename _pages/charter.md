@@ -176,6 +176,8 @@ Everyone (students, postdocs, and myself) will make mistakes in the lab. Think o
 
 In this section, I want to close with what are some specific expectations for everyone in the lab. Think of this as a sort of compact, where unwritten norms are spelled out in the interest of transparency, for all of us. This is not meant to be a rigid set of rules but rather a foundation for open communication, mutual respect, and shared growth. My hope is that by clearly expressing our expectations, we can foster a supportive and collaborative environment where every member feels valued, heard, and empowered to reach their full potential.
 
+Jump to: [Postdocs](#expectations-for-postdocs) · [PhD and MD/PhD students](#expectations-for-phd-and-mdphd-students) · [Master's and undergraduates](#expectations-for-masters-students-and-undergraduates)
+
 ### My commitments to you (in the broadest sense):
 
 - I promise to be present and to care about your well-being and development.
