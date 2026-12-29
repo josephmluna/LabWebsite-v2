@@ -19,19 +19,17 @@ author_profile: true
 : The lab attends the Biochemistry Dept Annual Retreat, and Alexa wins best poster! Congratulations Alexa!
 
 06.2025
-: The lab welcomes Georgia and Rodney as student and teacher participants in the Cancer Center's Youth Engaged in Science (YES) program. Welcome Georgia and Rodney!
-: Soon, Vidusha and Joe head to the RNA Society meeting in San Diego, where Soon and Vidusha both win poster awards. Way to go!
+: Soon, Vidusha and Joe head to the RNA Society meeting in San Diego, where Soon and Vidusha both win poster awards!
 : Edie, Aryahi and Jillian all graduate. Congratulations to our 2025 grads!
+: The lab welcomes Georgia and Rodney as student and teacher participants in the Cancer Center's Youth Engaged in Science (YES) program. Welcome Georgia and Rodney!
 
 05.2025
-: The lab gathers for its third annual BBQ.
-: Edie, Aryahi and Jillian present their senior capstone projects. Way to go!
+: Edie, Aryahi and Jillian present their senior capstone projects, and the lab gathers for its third annual BBQ. Way to go!
 
 04.2025
 : Soon Yi's paper on inherent specificity and variation sensitivity as quantitative metrics for RNA binding proteins is up on **[bioRxiv](https://doi.org/10.1101/2025.03.28.646018)**. Congratulations Soon Yi!
 : Shashi presents our circular RNA work to the department. Way to go Shashi!
-: Joe gives an invited seminar at The Ohio State University. Special thanks to Vlad Belyy and this lab for the invitation!
-: Joe gives an invited seminar at Cleveland State University. Special thanks to Bibo Li for the invitation!
+: Joe gives invited seminars at The Ohio State University and Cleveland State University. Special thanks to Vlad Belyy and Bibo Li for the invitations!
 
 03.2025
 : Joe presents at the 1st ever EMBL RBP meeting in beautiful Heidelberg, Germany.
@@ -53,18 +51,17 @@ author_profile: true
 : Soon (PhD), Brittany (PhD), Nadia (MS) and Saad (BS) all graduate. Congratulations to our 2024 grads!
 
 05.2024
-: Nadia defends her Master's thesis. Congratulations Nadia!!
+: Nadia defends her Master's thesis. Congratulations Nadia!
 
 04.2024
-: Our colocalization CLIP story is published in **[RNA](https://doi.org/10.1261/rna.079890.123)**! Our first lab publication is now out. Here we describe a new way to achieve subcellular resolution for protein-RNA interactions.
-: Soon defends his PhD thesis, and his paper is accepted on the same day. Congratulations Soon!
-: Soon presents a poster at a Cold Spring Harbor Laboratory meeting.
+: Soon Yi defends his PhD thesis, and his colocalization CLIP paper is accepted on the same day. Congratulations Soon!
+: That paper is now out in **[RNA](https://doi.org/10.1261/rna.079890.123)**, our first lab publication! We describe a new way to achieve subcellular resolution for protein-RNA interactions.
 
 03.2024
-: Edie awarded a Hansen summer scholarship. Go Edie!
+: Edie is awarded a Hanson summer scholarship. Go Edie!
 
 01.2024
-: Brittany defends her PhD thesis. Congratulations Brittany!!
+: Brittany defends her PhD thesis. Congratulations Brittany!
 
 10.2023
 : The lab's first preprint is now up on **[bioRxiv](https://doi.org/10.1101/2023.10.26.563984)**! We introduce a new method to map protein-RNA interactions with subcellular resolution. Congrats to the first author Soon Yi and Dr. Shashi Singh for making this happen!
@@ -74,7 +71,7 @@ author_profile: true
 
 08.2023
 : Jillian and Saad present posters at the Intersections Undergrad Research symposium. Way to go!
-: The lab celebrates AUG 1 with a trip for Mitchell's ice cream. Joe coincidentally wears the same shirt as last years photo.
+: The lab returns to Mitchell's for AUG 1, officially a tradition now. Joe coincidentally wears the same shirt as last year's photo.
 
 07.2023
 : The lab presented six posters at the Biochemistry Dept Annual Retreat.
@@ -82,25 +79,23 @@ author_profile: true
 : Soon Yi joins the lab as a PhD student, transitioning from the Jankowsky Lab for his final year. Welcome Soon!
 
 05.2023
-: At the first Lab BBQ in Lakewood Park, we bid farewell to Seonghwan!
-: Seonghwan graduates with his Master's degree. Congratulations Seonghwan!!
-: Saad awarded an undergraduate SOURCE summer fellowship . Go Saad!
+: Seonghwan graduates with his Master's degree, and we send him off at our first Lab BBQ in Lakewood Park. Congratulations Seonghwan!
+: Saad is awarded an undergraduate SOURCE summer fellowship. Go Saad!
 
 04.2023
 : Joe heads to the 2023 NCI RNA Symposium.
 
 03.2023
-: Joe gives a seminar in the Department of Pharmacology. Special thanks to Beata Jastrzebska for the invite!
-: Seonghwan defends his Master's thesis. Congratulations Seonghwan!!
-: Joe gives a seminar at the Metro Health Medical Center. Special thanks to Khalid Sossey-Alaoui for hosting!
+: Joe and Soon Yi head to the Systems Biology: Global Regulation of Gene Expression meeting at Cold Spring Harbor Laboratory, where Soon presents a poster.
+: Seonghwan defends his Master's thesis. Congratulations Seonghwan!
+: Joe gives seminars in the Department of Pharmacology and at MetroHealth Medical Center. Thanks to Beata Jastrzebska and Khalid Sossey-Alaoui for hosting!
 
 02.2023
-: Jillian awarded a Hansen summer scholarship. Go Jillian!
+: Jillian is awarded a Hanson summer scholarship. Go Jillian!
 
 01.2023
 : Microscope install week with a new Cytation 7. Life is good in 96 wells!
-: Jillian Moncel joins as an undergraduate researcher. Welcome Jillian!
-: Brittany Stawicki joins the lab as a PhD student, transitioning from the Jankowsky Lab for her final year. Welcome Brittany!
+: Jillian Moncel joins as an undergraduate researcher, and Brittany Stawicki joins for her final PhD year, transitioning from the Jankowsky Lab. Welcome both!
 
 12.2022
 : Joe gives the first State-of-the-lab meeting. By the numbers: we're now 2 postdocs, 1 PhD student, 2 master's students, and 2 undergraduates. A total of 8 grants applied for, 2 awarded. Lab built and main projects up and running. Excited for year 2!
@@ -113,11 +108,10 @@ author_profile: true
 : The lab ventures to the Rustbelt RNA meeting in the nearby health education campus.
 
 09.2022
-: Edie Barlin joins as an undergraduate researcher. Welcome Edie!
-: Vidusha Kothwela joins the lab for her PhD. Welcome Vidusha!
+: Edie Barlin joins as an undergraduate researcher and Vidusha Kothwela joins for her PhD. Welcome Edie and Vidusha!
 
 08.2022
-: Nadia Richardson joins the lab as a Master’s student. Welcome Nadia!
+: Nadia Richardson joins the lab as a Master's student. Welcome Nadia!
 : Saad presents a poster at the Intersections Undergrad Research symposium.
 : The lab ushers in AUG 1 with a trip to Mitchell's. A standing lab tradition in the making?
 
@@ -129,8 +123,7 @@ author_profile: true
 : The lab is awarded its first grant, an Innovation Pilot Grant from the Case Comprehensive Cancer Center.
 
 02.2022
-: Amra Ismail joins the lab as postdoc. Welcome Amra!
-: Seonghwan Song joins the lab as a Master’s student. Welcome Seonghwan!
+: Amra Ismail joins as a postdoc and Seonghwan Song as a Master's student. Welcome both!
 
 01.2022
 : Saad Badat joins the lab as an undergraduate researcher. Welcome Saad!
