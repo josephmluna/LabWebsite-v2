@@ -1,0 +1,39 @@
+---
+layout: single
+title: "People"
+permalink: /people/
+author_profile: true
+---
+
+{% assign current = site.people | where_exp: "p", "p.alumni != true" %}
+{% assign pi = current | where: "pi", true %}
+{% assign others = current | where_exp: "p", "p.pi != true" | sort: "title" %}
+{% assign ordered = pi | concat: others %}
+
+<div class="people-grid">
+{% for p in ordered %}
+{% assign has_bio = p.content | strip | size %}
+{% if has_bio > 0 %}<a class="person-card" href="{{ p.url | relative_url }}">{% else %}<div class="person-card">{% endif %}
+{% if p.photo %}<img src="{{ p.photo | relative_url }}" alt="{{ p.title }}">{% else %}<div class="person-card__blank"></div>{% endif %}
+<div class="person-card__name">{{ p.title }}</div>
+<div class="person-card__role">{{ p.role }}</div>
+{% if has_bio > 0 %}</a>{% else %}</div>{% endif %}
+{% endfor %}
+</div>
+
+<h2>Alumni</h2>
+
+<table class="alumni-table">
+<thead><tr><th>Name</th><th>Role</th><th>Years</th><th>Where now</th></tr></thead>
+<tbody>
+{% for a in site.data.alumni %}
+{% assign pg = site.people | where: "title", a.name | first %}
+<tr>
+<td>{% if pg %}<a href="{{ pg.url | relative_url }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}</td>
+<td>{{ a.role }}</td>
+<td>{{ a.years }}</td>
+<td>{{ a.now }}</td>
+</tr>
+{% endfor %}
+</tbody>
+</table>

@@ -1,0 +1,21 @@
+# Order of the links in the header. Reorder or add links here.
+# Home is the site title (top left), so it is not listed.
+
+main:
+  - title: "Research"
+    url: /research/
+
+  - title: "People"
+    url: /people/
+
+  - title: "Publications"
+    url: /publications/
+
+  - title: "News"
+    url: /news/
+
+  - title: "Charter"
+    url: /charter/
+
+  - title: "Contact"
+    url: /contact/

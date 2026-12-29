@@ -1,0 +1,315 @@
+# Publications list. One entry per paper; add new ones anywhere (the page sorts by year).
+# authors: comma separated full names, no commas inside a name.
+# pinned: true floats a paper to the top of the page.
+# preprint: preprint DOI.  pmc: full PMC URL.  links: extra labelled links (label + url; blank url is hidden).
+# PDF: drop the file at files/pdf/<id>.pdf and the PDF link appears automatically. No field needed.
+
+- id: kawashima-2026-hog1
+  title: "Hog1/p38 and ZAKα drive Shwachman-Diamond syndrome and provide targets to improve cell growth"
+  authors: "Nozomu Kawashima, Neha Prasad, Frank Tedeschi, Hrishikesh M. Mehta, Noah Saito, Cameron Jones, Xin Chen, Anca Manuela Hristodor, Gao Zhou, Joseph M. Luna, Marco Cipolli, Valentino Bezzerri, Seth J. Corey"
+  venue: "bioRxiv"
+  year: 2026
+  doi: "10.64898/2026.02.05.703873"
+  pinned: false
+
+- id: schindler-2026-nitric
+  title: "Nitric oxide drives proteomic diversity through alternative splicing"
+  authors: "Joseph C. Schindler, Puneet Seth, Alfred Hausladen, E. Ricky Chan, Jun Yang, Jun Qin, Zhaoxia Qian, Divya Seth, Kathleen Lundberg, Joseph M. Luna, Richard T. Premont, Jonathan S. Stamler"
+  venue: "Molecular Cell"
+  year: 2026
+  doi: "10.1016/j.molcel.2026.04.024"
+  pmc: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215193/"
+  pinned: false
+
+- id: yi-2026-clipittyclip
+  title: "CLIPittyClip: a single-command framework for CLIP sequencing data analysis"
+  authors: "Soon Yi, Joseph M. Luna"
+  venue: "NAR Genomics and Bioinformatics"
+  year: 2026
+  doi: "10.1093/nargab/lqag138"
+  pmc: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13748876/"
+  pinned: false
+
+- id: yi-2026-inherent
+  title: "Inherent specificity and variation sensitivity as quantitative metrics for RNA binding proteins"
+  authors: "Soon Yi, Shashi S. Singh, Xuan Ye, Rohan Krishna, Vidusha Kothwela, Eckhard Jankowsky, Joseph M. Luna"
+  venue: "Genome Biology"
+  year: 2026
+  doi: "10.1186/s13059-026-04352-z"
+  preprint: "10.1101/2025.03.28.646018"
+  pinned: false
+
+- id: yi-2024-mapping
+  title: "Mapping RNA-Protein Interactions with Subcellular Resolution Using Colocalization CLIP"
+  authors: "Soon Yi, Shashi S Singh, Kathryn Rozen-Gagnon, Joseph M. Luna"
+  venue: "RNA"
+  year: 2024
+  doi: "10.1261/rna.079890.123"
+  preprint: "10.1101/2023.10.26.563984"
+  pmc: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11182006/"
+  pinned: false
+
+- id: pen-2024-genome
+  title: "A genome-wide arrayed CRISPR screen identifies PLSCR1 as an intrinsic barrier to SARS-CoV-2 entry that recent virus variants have evolved to resist"
+  authors: "Jérémie Le Pen, Gabrielle Paniccia, Volker Kinast, Marcela Moncada-Velez, Alison W. Ashbrook, Michael Bauer, H.-Heinrich Hoffmann, Ana Pinharanda, Inna Ricardo-Lax, Ansgar F. Stenzel, Edwin A. Rosado-Olivieri, Kenneth H. Dinnon, William C. Doyle, Catherine A. Freije, Seon-Hui Hong, Danyel Lee, Tyler Lewy, Joseph M. Luna, Avery Peace, Carltin Schmidt, William M. Schneider, Roni Winkler, Elaine Z. Yip, Chloe Larson, Timothy McGinn, Miriam-Rose Menezes, Lavoisier Ramos-Espiritu, Priyam Banerjee, John T. Poirier, Francisco J. Sànchez-Rivera, Aurélie Cobat, Qian Zhang, Jean-Laurent Casanova, Thomas S. Carroll, J. Fraser Glickman, Eleftherios Michailidis, Brandon Razooky, Margaret R. MacDonald, Charles M. Rice"
+  venue: "PLOS Biology"
+  year: 2024
+  doi: "10.1371/journal.pbio.3002767"
+  preprint: "10.1101/2024.02.16.580725"
+  pmc: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11486371/"
+  pinned: false
+
+- id: lee-2023-inborn
+  title: "Inborn errors of OAS–RNase L in SARS-CoV-2–related multisystem inflammatory syndrome in children"
+  authors: "Danyel Lee, Jérémie Le Pen, Ahmad Yatim, Beihua Dong, Yann Aquino, Masato Ogishi, Rémi Pescarmona, Estelle Talouarn, Darawan Rinchai, Peng Zhang, Magali Perret, Zhiyong Liu, Iolanda Jordan, Sefika Elmas Bozdemir, Gulsum Iclal Bayhan, Camille Beaufils, Lucy Bizien, Aurelie Bisiaux, Weite Lei, Milena Hasan, Jie Chen, Christina Gaughan, Abhishek Asthana, Valentina Libri, Joseph M. Luna, Fabrice Jaffré, H.-Heinrich Hoffmann, Eleftherios Michailidis, Marion Moreews, Yoann Seeleuthner, Kaya Bilguvar, Shrikant Mane, Carlos Flores, Yu Zhang, Andrés A. Arias, Rasheed Bailey, Agatha Schlüter, Baptiste Milisavljevic, Benedetta Bigio, Tom Le Voyer, Marie Materna, Adrian Gervais, Marcela Moncada-Velez, Francesca Pala, Tomi Lazarov, Romain Levy, Anna-Lena Neehus, Jérémie Rosain, Jessica Peel, Yi-Hao Chan, Marie-Paule Morin, Rosa Maria Pino-Ramirez, Serkan Belkaya, Lazaro Lorenzo, Jordi Anton, Selket Delafontaine, Julie Toubiana, Fanny Bajolle, Victoria Fumadó, Marta L. DeDiego, Nadhira Fidouh, Flore Rozenberg, Jordi Pérez-Tur, Shuibing Chen, Todd Evans, Frédéric Geissmann, Pierre Lebon, Susan R. Weiss, Damien Bonnet, Xavier Duval, CoV-Contact Cohort§, COVID Human Genetic Effort¶, Qiang Pan-Hammarström, Anna M. Planas, Isabelle Meyts, Filomeen Haerynck, Aurora Pujol, Vanessa Sancho-Shimizu, Clifford L. Dalgard, Jacinta Bustamante, Anne Puel, Stéphanie Boisson-Dupuis, Bertrand Boisson, Tom Maniatis, Qian Zhang, Paul Bastard, Luigi Notarangelo, Vivien Béziat, Rebeca Perez de Diego, Carlos Rodriguez-Gallego, Helen C. Su, Richard P. Lifton, Emmanuelle Jouanguy, Aurélie Cobat, Laia Alsina, Sevgi Keles, Elie Haddad, Laurent Abel, Alexandre Belot, Lluis Quintana-Murci, Charles M. Rice, Robert H. Silverman, Shen-Ying Zhang, Jean-Laurent Casanova, Loubna Alavoine, Sylvie Behillil, Charles Burdet, Charlotte Charpentier, Aline Dechanet, Diane Descamps, Xavier Duval, Jean-Luc Ecobichon, Vincent Enouf, Wahiba Frezouls, Nadhira Houhou, Ouifiya Kafif, Jonathan Lehacaut, Sophie Letrou, Bruno Lina, Jean-Christophe Lucet, Pauline Manchon, Mariama Nouroudine, Valentine Piquard, Caroline Quintin, Michael Thy, Sarah Tubiana, Sylvie van der Werf, Valérie Vignali, Benoit Visseaux, Yazdan Yazdanpanah, Abir Chahine, Nawal Waucquier, Maria-Claire Migaud, Dominique Deplanque, Félix Djossou, Mayka Mergeay-Fabre, Aude Lucarelli, Magalie Demar, Léa Bruneau, Patrick Gérardin, Adrien Maillot, Christine Payet, Bruno Laviolle, Fabrice Laine, Christophe Paris, Mireille Desille-Dugast, Julie Fouchard, Denis Malvy, Duc Nguyen, Thierry Pistone, Pauline Perreau, Valérie Gissot, Carole Le Goas, Samatha Montagne, Lucie Richard, Catherine Chirouze, Kévin Bouiller, Maxime Desmarets, Alexandre Meunier, Benjamin Lefèvre, Hélène Jeulin, Karine Legrand, Sandra Lomazzi, Bernard Tardy, Amandine Gagneux-Brunon, Frédérique Bertholon, Elisabeth Botelho-Nevers, Kouakam Christelle, Leturque Nicolas, Layidé Roufai, Karine Amat, Sandrine Couffin-Cadiergues, Hélène Espérou, Samia Hendou, Laurent Abel, Hassan Abolhassani, Sergio Aguilera-Albesa, Alessandro Aiuti, Ozge Metin Akcan, Nihal Akcay, Gulsum Alkan, Suzan A. Alkhater, Luis Miguel Allende, Yosunkaya Alper, Naima Amenzoui, Mark S. Anderson, Lisa Arkin, Melodie Aubart, Iryna Avramenko, Şehnaz Aydemir, Zeynep Gökçe Gayretli Aydin, Caner Aytekin, Gökhan Aytekin, Selma Erol Aytekin, Silvia Yumi Bando, Kathie Beland, Serkan Belkaya, Catherine M. Biggs, Agurtzane Bilbao Aburto, Geraldine Blanchard-Rohner, Daniel Blázquez-Gamero, Marketa Bloomfield, Dusan Bogunovic, Anastasia Bondarenko, Alessandro Borghesi, Amed Aziz Bousfiha, Oksana Boyarchuk, Petter Brodin, Yenan Bryceson, Giorgia Bucciol, Valeria Calcaterra, Giorgio Casari, Andre Cavalcanti, Jale Bengi Celik, George P. Chrousos, Roger Colobran, Antonio Condino-Neto, Francesca Conti, Megan Cooper, Taner Coskuner, Cyril Cyrus, Enza D’Auria, Selket Delafontaine, Beth A. Drolet, Burcu Bursal Duramaz, Loubna El Zein, Marwa H. Elnagdy, Melike Emiroglu, Emine Hafize Erdeniz, Marianna Fabi, Hagit Baris Feldman, Jacques Fellay, Filip Fencl, Filippos Filippatos, Julie Freiss, Jiri Fremuth, Alenka Gagro, Blanca Garcia-Solis, Gianluca Vergine, Rafaela González-Montelongo, Yahya Gul, Belgin Gülhan, Sara Sebnem Kilic Gultekin, Marta Gut, Rabih Halwani, Lennart Hammarström, Nevin Hatipoğlu, James Heath, Sarah E. Henrickson, Elisa Hernandez-Brito, Ilse Hoffman, Levi Hoste, Elena Hsieh, Antonio Íñigo-Campos, Yuval Itan, Petr Jabandziev, Bahar Kandemir, Saliha Kanık-Yüksek, Hasan Kapakli, Adem Karbuz, Ozgur Kasapcopur, Robin Kechiche, Yasemin Kendir Demirkol, Omer Kilic, Stella Kim Hansen, Adam Klocperk, Yu-Lung Lau, Jan Lebl, José M. Lorenzo-Salazar, Carrie L. Lucas, Majistor Maglorius, Laura Marque, Yeray Novoa Medina, Abián Montesdeoca Melián, Alexios-Fotios A. Mentis, Michele T. Pato, Athanasios Michos, Joshua D. Milner, Trine H. Mogensen, Adrián Muñoz-Barrera, Serdar Nepesov, João Farela Neves, Ashley Ng, Lisa F. P. Ng, Antonio Novelli, Giuseppe Novelli, Fatma Nur Oz, J. Gonzalo Ocejo-Viñals, Satoshi Okada, Zerrin Orbak, Ahmet Osman Kilic, Hind Ouair, Şadiye Kübra Tüter Öz, Tayfun Özçelik, Esra Akyüz Özkan, Aslınur Özkaya Parlakay, Carlos N. Pato, Estela Paz-Artal, Simon Pelham, Isabelle Pellier, Quentin Philippot, Laura Planas-Serra, Samira Plassart, Petra Pokorna, Meltem Polat, Cecilia Poli, Carolina Prando, Laurent Renia, Jacques G. Rivière, Agustí Rodríguez-Palmero, Lucie Roussel, Luis A. Rubio-Rodriguez, Moro Salifu, Lumir Sasek, Laura Sasia, Anna Scherbina, Erica Schmitt, Anna Sediva, Esra Sevketoglu, Katerina Slaba, Ondrej Slaby, Ali Sobh, Jordi Solé-Violán, Pere Soler-Palacin, Lien De Somer, Betül Sözeri, András N. Spaan, Yuriy Stepanovskiy, Stuart G. Tangye, Gonul Tanir, Elizabeth Barbara Tatsi, Christian W. Thorball, Selda Hancerli Torun, Stuart Turvey, Mohammed J. Uddin, Emel Uyar, Juan Valencia-Ramos, Ana Maria Van Den Rym, Hulya Vatansev, Martín Castillo de Vera, François Vermeulen, Donald C. Vinh, Alla Volokha, Horst von Bernuth, Carine Wouters, Aysun Yahşi, Volkan Yarar, Osman Yesilbas, Mehmet Yıldız, Mayana Zatz, Pawel Zawadzki, Gianvincenzo Zuccotti, Shen-Ying Zhang, Jean-Laurent Casanova"
+  venue: "Science"
+  year: 2023
+  doi: "10.1126/science.abo3627"
+  pmc: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10451000/"
+  pinned: false
+
+- id: yang-2023-ox40l
+  title: "OX40L-expressing recombinant modified vaccinia virus Ankara induces potent antitumor immunity via reprogramming Tregs"
+  authors: "Ning Yang, Yi Wang, Shuaitong Liu, Shanza Baseer Tariq, Joseph M. Luna, Gregory Mazo, Adrian Tan, Tuo Zhang, Jiahu Wang, Wei Yan, John Choi, Anthony Rossi, Jenny Zhaoying Xiang, Charles M. Rice, Taha Merghoub, Jedd D. Wolchok, Liang Deng"
+  venue: "Journal of Experimental Medicine"
+  year: 2023
+  doi: "10.1084/jem.20221166"
+  pmc: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10165539/"
+  pinned: false
+
+- id: yang-2022-lung
+  title: "Lung type II alveolar epithelial cells collaborate with CCR2+ inflammatory monocytes in host defense against poxvirus infection"
+  authors: "Ning Yang, Joseph M. Luna, Peihong Dai, Yi Wang, Charles M. Rice, Liang Deng"
+  venue: "Nature Communications"
+  year: 2022
+  doi: "10.1038/s41467-022-29308-2"
+  preprint: "10.1101/2020.01.20.910927"
+  pmc: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8964745/"
+  pinned: false
+
+- id: kabbani-2022-human
+  title: "Human hepatocyte PNPLA3-148M exacerbates rapid non-alcoholic fatty liver disease development in chimeric mice"
+  authors: "Mohammad Kabbani, Eleftherios Michailidis, Sandra Steensels, Clifton G. Fulmer, Joseph M. Luna, Jérémie Le Pen, Matteo Tardelli, Brandon Razooky, Inna Ricardo-Lax, Chenhui Zou, Briana Zeck, Ansgar F. Stenzel, Corrine Quirk, Lander Foquet, Alison W. Ashbrook, William M. Schneider, Serkan Belkaya, Gadi Lalazar, Yupu Liang, Meredith Pittman, Lindsey Devisscher, Hiroshi Suemizu, Neil D. Theise, Luis Chiriboga, David E. Cohen, Robert Copenhaver, Markus Grompe, Philip Meuleman, Baran A. Ersoy, Charles M. Rice, Ype P. de Jong"
+  venue: "Cell Reports"
+  year: 2022
+  doi: "10.1016/j.celrep.2022.111321"
+  pmc: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11587767/"
+  pinned: false
+
+- id: hoffmann-2021-functional
+  title: "Functional interrogation of a SARS-CoV-2 host protein interactome identifies unique and shared coronavirus host factors"
+  authors: "H.-Heinrich Hoffmann, Francisco J. Sánchez-Rivera, William M. Schneider, Joseph M. Luna, Yadira M. Soto-Feliciano, Alison W. Ashbrook, Jérémie Le Pen, Andrew A. Leal, Inna Ricardo-Lax, Eleftherios Michailidis, Yuan Hao, Ansgar F. Stenzel, Avery Peace, Johannes Zuber, C. David Allis, Scott W. Lowe, Margaret R. MacDonald, John T. Poirier, Charles M. Rice"
+  venue: "Cell Host & Microbe"
+  year: 2021
+  doi: "10.1016/j.chom.2020.12.009"
+  preprint: "10.1101/2020.09.11.291716"
+  pmc: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7833927/"
+  pinned: false
+
+- id: schneider-2021-genome
+  title: "Genome-Scale Identification of SARS-CoV-2 and Pan-coronavirus Host Factor Networks"
+  authors: "William M. Schneider, Joseph M. Luna, H.-Heinrich Hoffmann, Francisco J. Sánchez-Rivera, Andrew A. Leal, Alison W. Ashbrook, Jérémie Le Pen, Inna Ricardo-Lax, Eleftherios Michailidis, Avery Peace, Ansgar F. Stenzel, Scott W. Lowe, Margaret R. MacDonald, Charles M. Rice, John T. Poirier"
+  venue: "Cell"
+  year: 2021
+  doi: "10.1016/j.cell.2020.12.006"
+  preprint: "10.1101/2020.10.07.326462"
+  pmc: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7796900/"
+  pinned: false
+
+- id: rozengagnon-2021-argonaute
+  title: "Argonaute-CLIP delineates versatile, functional RNAi networks in Aedes aegypti, a major vector of human viruses"
+  authors: "Kathryn Rozen-Gagnon, Meigang Gu, Joseph M. Luna, Ji-Dung Luo, Soon Yi, Sasha Novack, Eliana Jacobson, Wei Wang, Matthew R. Paul, Troels K.H. Scheel, Thomas Carroll, Charles M. Rice"
+  venue: "Cell Host & Microbe"
+  year: 2021
+  doi: "10.1016/j.chom.2021.03.004"
+  pmc: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8699793/"
+  pinned: false
+
+- id: frank-2021-drul
+  title: "DRUL for school: Opening Pre-K with safe, simple, sensitive saliva testing for SARS-CoV-2"
+  authors: "Mayu O. Frank, Nathalie E. Blachere, Salina Parveen, Ezgi Hacisuleyman, John Fak, Joseph M. Luna, Eleftherios Michailidis, Samara Wright, Pamela Stark, Ann Campbell, Ashley Foo, Thomas P. Sakmar, Virginia Huffman, Marissa Bergh, Audrey Goldfarb, Andres Mansisidor, Agata L. Patriotis, Karl H. Palmquist, Nicolas Poulton, Rachel Leicher, César D. M. Vargas, Irene Duba, Arlene Hurley, Joseph Colagreco, Nicole Pagane, Dana E. Orange, Kevin Mora, Jennifer L. Rakeman, Randal C. Fowler, Helen Fernandes, Michelle F. Lamendola-Essel, Nicholas Didkovsky, Leopolda Silvera, Joseph Masci, Machelle Allen, Charles M. Rice, Robert B. Darnell"
+  venue: "PLOS ONE"
+  year: 2021
+  doi: "10.1371/journal.pone.0252949"
+  preprint: "10.1101/2021.04.03.21254873"
+  pmc: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8232451/"
+  pinned: false
+
+- id: ricardolax-2021-replication
+  title: "Replication and single-cycle delivery of SARS-CoV-2 replicons"
+  authors: "Inna Ricardo-Lax, Joseph M. Luna, Tran Thi Nhu Thao, Jérémie Le Pen, Yingpu Yu, H.-Heinrich Hoffmann, William M. Schneider, Brandon S. Razooky, Javier Fernandez-Martinez, Fabian Schmidt, Yiska Weisblum, Bettina Salome Trüeb, Inês Berenguer Veiga, Kimberly Schmied, Nadine Ebert, Eleftherios Michailidis, Avery Peace, Francisco J. Sánchez-Rivera, Scott W. Lowe, Michael P. Rout, Theodora Hatziioannou, Paul D. Bieniasz, John T. Poirier, Margaret R. MacDonald, Volker Thiel, Charles M. Rice"
+  venue: "Science"
+  year: 2021
+  doi: "10.1126/science.abj8430"
+  pmc: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9007107/"
+  pinned: false
+
+- id: yang-2021-intratumoral
+  title: "Intratumoral delivery of engineered recombinant modified vaccinia virus Ankara expressing Flt3L and OX40L generates potent antitumor immunity through activating the cGAS/STING pathway and depleting tumor-infiltrating regulatory T cells"
+  authors: "Ning Yang, Yi Wang, Shuaitong Liu, Joseph M. Luna, Gregory Mazo, Adrian Y. Tan, Tuo Zhang, Jiahu Wang, Wei Yan, John Choi, Anthony Rossi, Jenny Zhaoying Xiang, Charles M. Rice, Taha Merghoub, Jedd D. Wolchok, Liang Deng"
+  venue: "bioRxiv"
+  year: 2021
+  doi: "10.1101/2021.10.31.466698"
+  pinned: false
+
+- id: sarbanes-2020-ubiquitin
+  title: "E3 ubiquitin ligase Mindbomb 1 facilitates nuclear delivery of adenovirus genomes"
+  authors: "Stephanie L. Sarbanes, Vincent A. Blomen, Eric Lam, Søren Heissel, Joseph M. Luna, Thijn R. Brummelkamp, Erik Falck-Pedersen, H.-Heinrich Hoffmann, Charles M. Rice"
+  venue: "Proceedings of the National Academy of Sciences"
+  year: 2020
+  doi: "10.1073/pnas.2015794118"
+  pmc: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7817214/"
+  pinned: false
+
+- id: luna-2019-taming
+  title: "Taming a beast: lessons from the domestication of hepatitis C virus"
+  authors: "Joseph M. Luna, Mohsan Saeed, Charles M Rice"
+  venue: "Current Opinion in Virology"
+  year: 2019
+  doi: "10.1016/j.coviro.2019.02.008"
+  pmc: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6556422/"
+  pinned: false
+
+- id: robinson-2018-male
+  title: "Male germ cells support long-term propagation of Zika virus"
+  authors: "Christopher L. Robinson, Angie C. N. Chong, Alison W. Ashbrook, Ginnie Jeng, Julia Jin, Haiqi Chen, Elizabeth I. Tang, Laura A. Martin, Rosa S. Kim, Reyn M. Kenyon, Eileen Do, Joseph M. Luna, Mohsan Saeed, Lori Zeltser, Harold Ralph, Vanessa L. Dudley, Marc Goldstein, Charles M. Rice, C. Yan Cheng, Marco Seandel, Shuibing Chen"
+  venue: "Nature Communications"
+  year: 2018
+  doi: "10.1038/s41467-018-04444-w"
+  pmc: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5974187/"
+  pinned: false
+
+- id: billerbeck-2017-mouse
+  title: "Mouse models of acute and chronic hepacivirus infection"
+  authors: "Eva Billerbeck, Raphael Wolfisberg, Ulrik Fahnøe, Jing W. Xiao, Corrine Quirk, Joseph M. Luna, John M. Cullen, Alex S. Hartlage, Luis Chiriboga, Kalpana Ghoshal, W. Ian Lipkin, Jens Bukh, Troels K. H. Scheel, Amit Kapoor, Charles M. Rice"
+  venue: "Science"
+  year: 2017
+  doi: "10.1126/science.aal1962"
+  pmc: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5654634/"
+  pinned: false
+
+- id: luna-2017-argonaute
+  title: "Argonaute CLIP Defines a Deregulated miR-122-Bound Transcriptome that Correlates with Patient Survival in Human Liver Cancer"
+  authors: "Joseph M. Luna, Juan M. Barajas, Kun-yu Teng, Hui-Lung Sun, Michael J. Moore, Charles M. Rice, Robert B. Darnell, Kalpana Ghoshal"
+  venue: "Molecular Cell"
+  year: 2017
+  doi: "10.1016/j.molcel.2017.06.025"
+  pmc: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5603316/"
+  pinned: false
+
+- id: scheel-2017-global
+  title: "Global mapping of miRNA-target interactions in cattle (Bos taurus)"
+  authors: "Troels K. H. Scheel, Michael J. Moore, Joseph M. Luna, Eiko Nishiuchi, John Fak, Robert B. Darnell, Charles M. Rice"
+  venue: "Scientific Reports"
+  year: 2017
+  doi: "10.1038/s41598-017-07880-8"
+  pmc: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5557892/"
+  pinned: false
+
+- id: yu-2017-mirna
+  title: "miRNA independent hepacivirus variants suggest a strong evolutionary pressure to maintain miR-122 dependence"
+  authors: "Yingpu Yu, Troels K. H. Scheel, Joseph M. Luna, Hachung Chung, Eiko Nishiuchi, Margaret A. Scull, Natalia Echeverría, Inna Ricardo-Lax, Amit Kapoor, Ian W. Lipkin, Thomas J. Divers, Douglas F. Antczak, Bud C. Tennant, Charles M. Rice"
+  venue: "PLOS Pathogens"
+  year: 2017
+  doi: "10.1371/journal.ppat.1006694"
+  pmc: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5679655/"
+  pinned: false
+
+- id: luna-2016-mopping
+  title: "Mopping up miRNA: An integrated HBV transcript disrupts liver homeostasis by sequestering miR-122"
+  authors: "Joseph M. Luna, Eleftherios Michailidis, Charles M. Rice"
+  venue: "Journal of Hepatology"
+  year: 2016
+  doi: "10.1016/j.jhep.2015.10.023"
+  pinned: false
+
+- id: scheel-2016-broad
+  title: "A Broad RNA Virus Survey Reveals Both miRNA Dependence and Functional Sequestration"
+  authors: "Troels K.H. Scheel, Joseph M. Luna, Matthias Liniger, Eiko Nishiuchi, Kathryn Rozen-Gagnon, Amir Shlomai, Gaël Auray, Markus Gerber, John Fak, Irene Keller, Rémy Bruggmann, Robert B. Darnell, Nicolas Ruggli, Charles M. Rice"
+  venue: "Cell Host & Microbe"
+  year: 2016
+  doi: "10.1016/j.chom.2016.02.007"
+  pmc: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4826034/"
+  pinned: false
+
+- id: ramanan-2016-viral
+  title: "Viral genome imaging of hepatitis C virus to probe heterogeneous viral infection and responses to antiviral therapies"
+  authors: "Vyas Ramanan, Kartik Trehan, Mei.-Lyn. Ong, Joseph M. Luna, Hans.-Heinrich Hoffmann, Christine Espiritu, Timothy P. Sheahan, Hamsika Chandrasekar, Robert E. Schwartz, Kathleen S. Christine, Charles M. Rice, Alexander van Oudenaarden, Sangeeta N. Bhatia"
+  venue: "Virology"
+  year: 2016
+  doi: "10.1016/j.virol.2016.04.020"
+  pmc: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5366982/"
+  pinned: false
+
+- id: luna-2016-present
+  title: "Present and not reporting for duty: dsRNAi in mammalian cells"
+  authors: "Joseph M. Luna, Xianfang Wu, Charles M Rice"
+  venue: "The EMBO Journal"
+  year: 2016
+  doi: "10.15252/embj.201695933"
+  pmc: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5283593/"
+  pinned: false
+
+- id: luna-2015-hepatitis
+  title: "Hepatitis C Virus RNA Functionally Sequesters miR-122"
+  authors: "Joseph M. Luna, Troels K.H. Scheel, Tal Danino, Katharina S. Shaw, Aldo Mele, John J. Fak, Eiko Nishiuchi, Constantin N. Takacs, Maria Teresa Catanese, Ype P. de Jong, Ira M. Jacobson, Charles M. Rice, Robert B. Darnell"
+  venue: "Cell"
+  year: 2015
+  doi: "10.1016/j.cell.2015.02.025"
+  pmc: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4386883/"
+  pinned: false
+
+- id: moore-2015-mirna
+  title: "miRNA–target chimeras reveal miRNA 3′-end pairing as a major determinant of Argonaute target specificity"
+  authors: "Michael J. Moore, Troels K. H. Scheel, Joseph M. Luna, Christopher Y. Park, John J. Fak, Eiko Nishiuchi, Charles M. Rice, Robert B. Darnell"
+  venue: "Nature Communications"
+  year: 2015
+  doi: "10.1038/ncomms9864"
+  pmc: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4674787/"
+  pinned: false
+
+- id: luna-2015-genomic
+  title: "A Genomic Portrait of Hepatitis C Virus and MicroRNA-122"
+  authors: "Joseph M. Luna"
+  venue: "PhD thesis, The Rockefeller University"
+  year: 2015
+  links:
+    - label: "Rockefeller University"
+      url: "https://digitalcommons.rockefeller.edu/student_theses_and_dissertations/287/"
+  pinned: false
+
+- id: riley-2012-ebv
+  title: "EBV and human microRNAs co‐target oncogenic and apoptotic viral and human genes during latency"
+  authors: "Kasandra J Riley, Gabrielle S Rabinowitz, Therese A Yario, Joseph M. Luna, Robert B Darnell, Joan A Steitz"
+  venue: "The EMBO Journal"
+  year: 2012
+  doi: "10.1038/emboj.2012.63"
+  pmc: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3343464/"
+  pinned: false
+
+- id: you-2011-end
+  title: "End game: Getting the most out of microRNAs"
+  authors: "Shihyun You, Catherine L. Murray, Joseph M. Luna, Charles M. Rice"
+  venue: "Proceedings of the National Academy of Sciences"
+  year: 2011
+  doi: "10.1073/pnas.1019613108"
+  pmc: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3044409/"
+  pinned: false
+
+- id: carthagena-2009-human
+  title: "Human TRIM Gene Expression in Response to Interferons"
+  authors: "Laetitia Carthagena, Anna Bergamaschi, Joseph M. Luna, Annie David, Pradeep D. Uchil, Florence Margottin-Goguet, Walther Mothes, Uriel Hazan, Catherine Transy, Gianfranco Pancino, Sébastien Nisole"
+  venue: "PLoS ONE"
+  year: 2009
+  doi: "10.1371/journal.pone.0004894"
+  pmc: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2654144/"
+  pinned: false
+
+- id: uchil-2008-trim
+  title: "TRIM E3 Ligases Interfere with Early and Late Stages of the Retroviral Life Cycle"
+  authors: "Pradeep D Uchil, Brian D Quinlan, Wai-Tsing Chan, Joseph M. Luna, Walther Mothes"
+  venue: "PLoS Pathogens"
+  year: 2008
+  doi: "10.1371/journal.ppat.0040016"
+  pmc: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2222954/"
+  pinned: false

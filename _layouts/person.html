@@ -1,0 +1,13 @@
+---
+layout: single
+---
+
+<div class="person-header">
+  <img src="{{ page.photo | relative_url }}" alt="{{ page.title }}">
+  <div>
+    <div class="person-header__role">{{ page.role }}</div>
+    {% if page.links %}<div>{% for l in page.links %}<a href="{{ l[1] }}" target="_blank" rel="noopener">{{ l[0] }}</a>{% unless forloop.last %} &middot; {% endunless %}{% endfor %}</div>{% endif %}
+  </div>
+</div>
+
+{{ content }}

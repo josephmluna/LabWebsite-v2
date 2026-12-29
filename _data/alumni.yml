@@ -1,0 +1,68 @@
+# Alumni table on the People page. Sorted alphabetically by last name. Leave a field "" if unknown.
+# If an alumnus also has a file in _people/ (with alumni: true), their name links to that bio page.
+# Dates marked "confirm" were inferred from news posts.
+
+- name: "Saad Badat"
+  role: "Undergraduate Researcher"
+  years: "2022–2024"
+  now: "Medical Student, NEOMED"
+
+- name: "Edie Barlin"
+  role: "Undergraduate Researcher"
+  years: "2022–2025"
+  now: ""
+
+- name: "Aryahi Deorukhkar"
+  role: "Undergraduate Researcher"
+  years: "2023–2025" # confirm
+  now: "PhD Student, Washington University in St. Louis"
+
+- name: "Kylee Hunter"
+  role: "Rotation Student"
+  years: "2024" # confirm
+  now: "PhD Student, Messer Lab, Cleveland Clinic"
+
+- name: "Amra Ismail"
+  role: "Postdoctoral Researcher"
+  years: "2022–2025"
+  now: ""
+
+- name: "Jillian Moncel"
+  role: "Undergraduate Researcher"
+  years: "2023–2025" # confirm
+  now: ""
+
+- name: "Daniella Obidi"
+  role: "Rotation Student"
+  years: "2026"
+  now: "MSTP M1"
+
+- name: "Nadia Richardson"
+  role: "MS Student"
+  years: "2022–2024" # confirm
+  now: "PhD Student, University of Louisville"
+
+- name: "Paxton Sandoval"
+  role: "Undergraduate Researcher"
+  years: "2023–2024"
+  now: "Undergraduate, University of Colorado Boulder"
+
+- name: "Shashi S. Singh"
+  role: "Postdoctoral Researcher"
+  years: "2022–2026"
+  now: "Postdoctoral Researcher, Dept. of Genetics and Genome Sciences, CWRU"
+
+- name: "Seonghwan Song"
+  role: "MS Student"
+  years: "2022–2023"
+  now: ""
+
+- name: "Brittany Stawicki"
+  role: "PhD Student"
+  years: "2023–2024" # confirm
+  now: ""
+
+- name: "Soon Yi"
+  role: "MD/PhD Student"
+  years: "2023–2024"
+  now: "Resident, Psychiatry (Research Track), U. Penn Medicine"
