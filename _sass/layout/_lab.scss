@@ -169,8 +169,8 @@
   margin: 1.5em 0;
 
   img {
-    flex: 0 0 45%;
-    width: 45%;
+    flex: 0 0 55%;
+    width: 55%;
     height: auto;
   }
 
@@ -315,5 +315,16 @@
     dt {
       margin-top: 1em;
     }
+  }
+}
+
+/* wide figure: image on its own, full width, description underneath */
+.feature--stack {
+  display: block;
+
+  img {
+    display: block;
+    width: 100%;
+    margin: 0 0 1em;
   }
 }

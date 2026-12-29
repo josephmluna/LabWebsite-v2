@@ -14,7 +14,7 @@ In addition, we are committed to training and mentoring the next generation of s
 **Location and Specificity in RBP:RNA Interactions**
 RNA-binding proteins don't act the same way everywhere in the cell. We've developed new tools that combine sequencing with proximity labeling to capture RBP:RNA interactions with subcellular resolution, revealing how a protein's targets and behavior can shift depending on where it's located. This work has also exposed a more basic gap in the field, since unlike binding affinity, RNA-binding specificity has no standard way to be measured. We're building new quantitative metrics and computational tools to define and compare specificity across RBPs, to ask how specificity itself changes with subcellular location and cellular state.
 {% endcapture %}
-{% include feature.html image="/images/research/CoCLIP.png" alt="Subcellular tools for RBP:RNA interactions" text=text %}
+{% include feature.html image="/images/research/CoCLIP.png" alt="Subcellular tools for RBP:RNA interactions" text=text stack=true %}
 
 {% capture text %}
 **Noncanonical RBPs during Viral Infection:**
