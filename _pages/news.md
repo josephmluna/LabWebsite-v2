@@ -4,11 +4,14 @@ title: "News"
 author_profile: true
 ---
 
+12.2026
+: Penelope Cloonan presents her work at the Intersections Undergraduate Research Symposium. Congratulations Penelope!
+
 11.2026
 : Two new papers are out from the lab this month! The first, CLIPittyClip, introduces a single command framework for CLIP data analysis and is now out in **[NAR Genomics and Bioinformatics](https://doi.org/10.1093/nargab/lqag138)**. The second, now out in **[Genome Biology](https://doi.org/10.1186/s13059-026-04352-z)**, presents quantitative metrics for RNA binding proteins that Soon Yi initially started in the Jankowsky lab. We are so excited that these two stories are finally out!
 
 10.2026
-: The entire lab heads to the Rustbelt RNA Meeting, now in Pittsburgh, where Rohan, Alexa and Vidusha all present posters!
+: The entire lab heads to the 2026 Rustbelt RNA Meeting in Pittsburgh, where Rohan, Alexa and Vidusha all present posters!
 : Ryan Agate joins as an undergraduate researcher. Welcome Ryan!
 
 09.2026
@@ -20,20 +23,21 @@ author_profile: true
 
 07.2026
 : Dr. Shashi Singh departs the lab to join Jacob Witten's lab in the Department of Genetics and Genome Sciences at CWRU. The lab floats the river to say farewell and wish him well on his new adventure!
-: The lab attends the Biochemistry Dept Annual Retreat with four posters.
+: The lab attends the Biochemistry Dept Annual Retreat, where Alexa, Vidusha, Shashi and Rohan present posters.
 
 05.2026
 : The lab gathers for its fifth annual BBQ, which doubles as a farewell party for Dr. Soon Yi, who starts as a psychiatry resident at U. Penn Medicine. Congratulations Soon!
 : Joe and Soon Yi head to the annual RNA Society meeting in Montreal, where Soon presents the specificity story.
 
 03.2026
-: Rohan passes his qualifying exam. Congratulations, PhD candidate!
-: The lab holds its annual cleanup day, followed by revolving sushi!
+: Rohan passes his qualifying exam. Congratulations Rohan!
+: Penelope Cloonan receives funding through the Provost's Sponsored Summer Research Program (SSRP). Congratulations Penelope!
+: The lab holds its annual cleanup day, followed by revolving sushi.
 
 02.2026
 : Akshita Nigam joins as an undergraduate researcher. Welcome Akshita!
-: Alexa passes her qualifying exam. Congratulations, PhD candidate!
-: Joe presents at the RNA Center works in progress. Special thanks to Jonathan Gott for organizing!
+: Alexa passes her qualifying exam. Congratulations Alexa!
+: Joe presents at the RNA Center works in progress. Special thanks to Jonatha Gott for organizing!
 
 10.2025
 : The 31st Annual Rustbelt RNA meeting kicks off, co-organized by Joe with Ashleigh Schaffer. Over 330 RNA scientists convened in nearby Huron, Ohio for a trainee focused RNA meeting.
@@ -66,7 +70,7 @@ author_profile: true
 
 11.2024
 : Kylee joins the lab for a rotation. Welcome Kylee!
-: The lab presents four posters at the Rustbelt RNA Meeting.
+: The lab heads to the 2024 Rustbelt RNA Meeting near Columbus, where Shashi, Amra, Vidusha and Soon all present posters.
 
 08.2024
 : Edie presents a poster at the Intersections Undergrad Research symposium.
@@ -78,8 +82,7 @@ author_profile: true
 : Soon (PhD), Brittany (PhD), Nadia (MS) and Saad (BS) all graduate. Congratulations to our 2024 grads!
 
 05.2024
-: The lab gathers for its third annual BBQ.
-: Nadia defends her Master's thesis. Congratulations Nadia!
+: The lab gathers for its third annual BBQ and congratulates Nadia for defending her Master's thesis.
 
 04.2024
 : Soon Yi defends his PhD thesis, and his colocalization CLIP paper is accepted on the same day. Congratulations Soon!
