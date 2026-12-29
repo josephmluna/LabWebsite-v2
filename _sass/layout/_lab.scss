@@ -271,3 +271,49 @@
 .page__content h4 {
   scroll-margin-top: 4em;
 }
+
+/* news: month on the left, that month's items stacked on the right, no bullets */
+.page__content dl {
+  display: grid;
+  grid-template-columns: 5.5em 1fr;
+  column-gap: 1em;
+  align-items: baseline;
+  margin: 0;
+
+  dt,
+  dd {
+    font-size: 1em;
+    line-height: 1.5;
+  }
+
+  dt {
+    grid-column: 1;
+    font-weight: 700;
+    margin: 0;
+    padding-top: 0.9em;
+  }
+
+  dd {
+    grid-column: 2;
+    margin: 0 0 0.4em;
+  }
+
+  /* first item of each month sits on the date's row; the rest stack below */
+  dt + dd {
+    padding-top: 0.9em;
+  }
+
+  @media (max-width: 600px) {
+    grid-template-columns: 1fr;
+
+    dt,
+    dt + dd {
+      grid-column: 1;
+      padding-top: 0;
+    }
+
+    dt {
+      margin-top: 1em;
+    }
+  }
+}
