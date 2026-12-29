@@ -34,7 +34,7 @@ author_profile: true
 : Joe gives an invited seminar at Cleveland State University. Special thanks to Bibo Li for the invitation!
 
 03.2025
-: Joe heads to the 1st ever EMBL RBP meeting in beautiful Heidelberg, Germany.
+: Joe presents at the 1st ever EMBL RBP meeting in beautiful Heidelberg, Germany.
 
 01.2025
 : Our two newest PhD students, Alexa Schnell and Rohan Krishna officially join the lab. Welcome!
