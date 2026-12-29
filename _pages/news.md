@@ -4,6 +4,9 @@ title: "News"
 author_profile: true
 ---
 
+11.2026
+: Two new papers are out from the lab this month! The first, CLIPittyClip, introduces a single command framework for CLIP data analysis and is now out in NAR Genomics and Bioinformatics. The second, now out in Genome Biology, presents quantitative metrics for RNA binding proteins that Soon Yi initially started in the Jankowsky lab. We are so excited that these two stories are finally out!
+
 10.2025
 : The 31st Annual Rustbelt RNA meeting kicks off, co-organized by Joe with Ashleigh Schaffer. Over 330 RNA scientists convened in nearby Huron, Ohio for a trainee focused RNA meeting.
 : Rohan and Alexa both pass their qualifying exams. Congratulations, PhD candidates!
@@ -25,6 +28,7 @@ author_profile: true
 : Edie, Aryahi and Jillian present their senior capstone projects. Way to go!
 
 04.2025
+: Soon Yi's paper on inherent specificity and variation sensitivity as quantitative metrics for RNA binding proteins is up on bioRxiv. Congratulations Soon Yi!
 : Shashi presents our circular RNA work to the department. Way to go Shashi!
 : Joe gives an invited seminar at The Ohio State University. Special thanks to Vlad Belyy and this lab for the invitation!
 : Joe gives an invited seminar at Cleveland State University. Special thanks to Bibo Li for the invitation!
@@ -61,6 +65,9 @@ author_profile: true
 
 01.2024
 : Brittany defends her PhD thesis. Congratulations Brittany!!
+
+10.2023
+: The lab's first preprint is now up on bioRxiv! We introduce a new method to map protein-RNA interactions with subcellular resolution. Congrats to the first author Soon Yi and Dr. Shashi Singh for making this happen!
 
 09.2023
 : Aryahi joins the lab as an undergraduate researcher. Welcome Aryahi!
