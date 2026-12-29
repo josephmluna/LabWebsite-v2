@@ -31,7 +31,7 @@ author_profile: true
 
 03.2026
 : Rohan passes his qualifying exam. Congratulations Rohan!
-: Penelope Cloonan receives funding through the Provost's Sponsored Summer Research Program (SSRP). Congratulations Penelope!
+: Penelope Cloonan receives funding through the Sponsored Summer Research Program (SSRP). Congratulations Penelope!
 : The lab holds its annual cleanup day, followed by revolving sushi.
 
 02.2026

@@ -20,8 +20,8 @@ We are always looking out for exceptional and creative graduate students from a 
 
 We welcome enthusiastic undergraduates interested in gaining hands-on research experience. A commitment of at least two years (including a summer) is recommended to allow students to develop valuable laboratory skills and contribute meaningfully to ongoing research projects. Undergraduate researchers can earn course credit for their work, and while academic year positions are on a volunteer basis, there are excellent opportunities for summer funding. I encourage students to explore these resources:
 
-- [SOURCE Summer Undergraduate Research Programs](https://case.edu/studentlife/ugresearch/find-programs-and-funding/undergraduate-research-office-funded-programs#Summer)
+- [Sponsored Summer Research Program (SSRP)](https://case.edu/studentlife/ugresearch/programs-and-funding/ssrp)
 - [Dept. of Biochemistry Hanson Fellowship](https://case.edu/medicine/biochemistry/degrees/BA-BS/Hanson-Scholar-Program)
-- [Provost Summer Undergraduate Research Grant (PSURG)](https://case.edu/studentlife/ugresearch/find-programs-and-funding/undergraduate-research-office-funded-programs/provost-summer)
+- [Cancer-focused Summer Undergraduate Research (CanSUR)](https://case.edu/cancer/training-education/cansur)
 
 If you're a CWRU undergraduate interested in joining us, please check back in early 2027 when the google form is available to apply.
