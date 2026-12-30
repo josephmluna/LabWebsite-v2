@@ -1,5 +1,5 @@
 ---
-permalink: /charter/
+permalink: /lab_charter/
 title: "Luna Lab Charter"
 author_profile: true
 ---

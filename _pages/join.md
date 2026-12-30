@@ -1,5 +1,7 @@
 ---
 permalink: /join/
+redirect_from:
+  - /contact/
 title: "Join"
 author_profile: true
 ---
