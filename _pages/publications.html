@@ -14,12 +14,12 @@ author_profile: true
 {% for p in ordered %}
 {% assign names = p.authors | split: ", " %}
 {% if names.size > 20 %}
-  {% capture first3 %}{% for n in names limit: 3 %}{{ n }}{% unless forloop.last %}, {% endunless %}{% endfor %}{% endcapture %}
-  {% if first3 contains "Joseph M. Luna" %}
-    {% assign authors = first3 | append: ", et al" %}
-  {% else %}
-    {% assign authors = first3 | append: ", ..., Joseph M. Luna, et al" %}
-  {% endif %}
+  {% comment %}Long author lists: first 3, Joe wherever he is, and the last 2, with ... for each gap.{% endcomment %}
+  {% assign last = names.size | minus: 1 %}{% assign last2 = names.size | minus: 2 %}
+  {% assign lunaix = -1 %}
+  {% for n in names %}{% if n == "Joseph M. Luna" %}{% assign lunaix = forloop.index0 %}{% endif %}{% endfor %}
+  {% assign prev = -1 %}
+  {% capture authors %}{% for n in names %}{% assign i = forloop.index0 %}{% if i < 3 or i == lunaix or i >= last2 %}{% assign gap = i | minus: prev %}{% if gap > 1 %}..., {% endif %}{{ n }}{% unless i == last %}, {% endunless %}{% assign prev = i %}{% endif %}{% endfor %}{% endcapture %}
 {% elsif names.size == 2 %}
   {% capture authors %}{{ names[0] }} and {{ names[1] }}{% endcapture %}
 {% elsif names.size > 2 %}
