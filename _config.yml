@@ -13,7 +13,7 @@ title                    : "Luna Lab"
 title_separator          : "-"
 name                     : &name "Luna Lab"
 description              : &description "Luna Lab for RNA Systems Virology, Case Western Reserve University"   # Update this with a general description of your site, this is the default if not overridden by a page
-url                      : https://josephmluna.github.io # TEMP until lunalab.org is pointed at this repo; then https://lunalab.org
+url                      : https://lunalab.org
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "josephmluna/LabWebsite-v2"
