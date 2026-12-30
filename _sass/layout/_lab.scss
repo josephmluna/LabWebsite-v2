@@ -334,3 +334,15 @@
     margin: 0 auto 1em;
   }
 }
+
+/* phones and tablets: every page link goes in the hamburger menu (the nav script
+   moves any item that does not fit, so make the plain items "too wide" to fit),
+   and the sidebar logo gets a usable size with no empty gap above it */
+@media screen and (max-width: 600px) {
+  .greedy-nav .visible-links > li:not(.persist) { min-width: 100vw; }
+}
+@media screen and (max-width: 1023px) {
+  .sidebar { padding-top: 0 !important; }
+  .author__avatar { width: auto; }
+  .author__avatar img { width: 110px; }
+}
