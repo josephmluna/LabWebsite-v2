@@ -11,10 +11,6 @@ author_profile: true
 {% assign ordered = pinned | concat: rest %}
 {% assign pdfs = site.static_files | where_exp: "f", "f.path contains '/files/pdf/'" %}
 
-{% if site.author.googlescholar %}
-<p>Also see our <a href="{{ site.author.googlescholar }}">Google Scholar profile</a>.</p>
-{% endif %}
-
 {% for p in ordered %}
 {% assign names = p.authors | split: ", " %}
 {% if names.size > 20 %}
