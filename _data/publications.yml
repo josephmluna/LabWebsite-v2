@@ -28,6 +28,9 @@
   year: 2026
   doi: "10.1093/nargab/lqag138"
   pmc: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13748876/"
+  links:
+    - label: "Code"
+      url: "https://github.com/LunaRNALab/CLIPittyClip"
   pinned: false
 
 - id: yi-2026-inherent
@@ -37,6 +40,11 @@
   year: 2026
   doi: "10.1186/s13059-026-04352-z"
   preprint: "10.1101/2025.03.28.646018"
+  links:
+    - label: "Code (RBPSpecificity)"
+      url: "https://github.com/LunaRNALab/RBPSpecificity"
+    - label: "Code (RBPEqBind)"
+      url: "https://github.com/LunaRNALab/RBPEqBind"
   pinned: false
 
 - id: yi-2024-mapping
