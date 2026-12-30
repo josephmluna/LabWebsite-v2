@@ -117,12 +117,18 @@
 
 /* sidebar: just the logo and the links */
 .author__avatar img {
-  width: 160px;
+  width: 190px;
   max-width: 100%;
   height: auto;
   padding: 0;
   border: 0;
   border-radius: 0;
+
+  /* bring the logo up closer to the "Luna Lab" title and center it in the sidebar */
+  @media screen and (min-width: 1024px) {
+    display: block;
+    margin: -1.8em auto 0;
+  }
 }
 
 .author__content,
